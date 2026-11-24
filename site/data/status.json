@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-23T18:49:48.457Z",
-  "startedAt": "2026-11-23T18:16:24.938Z",
+  "generated": "2026-11-24T02:12:13.020Z",
+  "startedAt": "2026-11-24T01:40:21.736Z",
   "healthy": true,
   "sources": {
     "defillama": "ok",
@@ -13,42 +13,42 @@
     "idmap": {
       "status": "updated",
       "count": 3045,
-      "lastSuccess": "2026-11-23T18:17:13.839Z"
+      "lastSuccess": "2026-11-24T01:42:10.493Z"
     },
     "universe": {
       "status": "updated",
-      "count": 658,
-      "lastSuccess": "2026-11-23T18:17:13.839Z"
+      "count": 657,
+      "lastSuccess": "2026-11-24T01:42:10.493Z"
     },
     "unlocks": {
       "status": "updated",
       "count": 220,
-      "lastSuccess": "2026-11-23T18:17:19.550Z"
+      "lastSuccess": "2026-11-24T01:42:12.067Z"
     },
     "defi": {
       "status": "updated",
-      "count": 420,
-      "lastSuccess": "2026-11-23T18:18:10.047Z"
+      "count": 419,
+      "lastSuccess": "2026-11-24T01:42:26.764Z"
     },
     "peers": {
       "status": "updated",
       "count": 291,
-      "lastSuccess": "2026-11-23T18:18:10.597Z"
+      "lastSuccess": "2026-11-24T01:42:27.174Z"
     },
     "meta": {
       "status": "updated",
       "count": 560,
-      "lastSuccess": "2026-11-23T18:20:44.730Z"
+      "lastSuccess": "2026-11-24T01:44:39.395Z"
     },
     "attention": {
       "status": "updated",
       "count": 757,
-      "lastSuccess": "2026-11-23T18:46:45.857Z"
+      "lastSuccess": "2026-11-24T02:09:40.567Z"
     },
     "supply": {
       "status": "updated",
       "count": 704,
-      "lastSuccess": "2026-11-23T18:17:13.839Z"
+      "lastSuccess": "2026-11-24T01:42:10.493Z"
     }
   },
   "problems": [],
