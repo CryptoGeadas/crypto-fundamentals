@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-27T17:16:22.497Z",
-  "startedAt": "2026-11-27T16:43:39.498Z",
-  "healthy": false,
+  "generated": "2026-11-28T16:10:21.059Z",
+  "startedAt": "2026-11-28T15:36:19.079Z",
+  "healthy": true,
   "sources": {
     "defillama": "ok",
     "coingecko": "ok",
-    "defillama-unlocks": "degraded",
+    "defillama-unlocks": "ok",
     "github": "ok",
     "audit": "ok"
   },
@@ -13,52 +13,54 @@
     "idmap": {
       "status": "updated",
       "count": 3065,
-      "lastSuccess": "2026-11-27T16:44:28.154Z"
+      "lastSuccess": "2026-11-28T15:38:07.784Z"
     },
     "universe": {
       "status": "updated",
-      "count": 659,
-      "lastSuccess": "2026-11-27T16:44:28.154Z"
+      "count": 660,
+      "lastSuccess": "2026-11-28T15:38:07.784Z"
     },
     "unlocks": {
       "status": "updated",
       "count": 221,
-      "lastSuccess": "2026-11-27T16:44:54.861Z"
+      "lastSuccess": "2026-11-28T15:38:30.900Z"
     },
     "defi": {
       "status": "updated",
-      "count": 419,
-      "lastSuccess": "2026-11-27T16:46:37.718Z"
+      "count": 420,
+      "lastSuccess": "2026-11-28T15:39:49.919Z"
     },
     "peers": {
       "status": "updated",
-      "count": 292,
-      "lastSuccess": "2026-11-27T16:46:38.136Z"
+      "count": 295,
+      "lastSuccess": "2026-11-28T15:39:50.322Z"
     },
     "meta": {
       "status": "updated",
-      "count": 558,
-      "lastSuccess": "2026-11-27T16:48:40.939Z"
+      "count": 560,
+      "lastSuccess": "2026-11-28T15:41:30.064Z"
     },
     "attention": {
       "status": "updated",
-      "count": 764,
-      "lastSuccess": "2026-11-27T17:13:42.109Z"
+      "count": 765,
+      "lastSuccess": "2026-11-28T16:07:31.017Z"
     },
     "supply": {
       "status": "updated",
-      "count": 711,
-      "lastSuccess": "2026-11-27T16:44:28.154Z"
+      "count": 712,
+      "lastSuccess": "2026-11-28T15:38:07.784Z"
     }
   },
-  "problems": [
-    {
-      "level": "warning",
-      "source": "defillama-unlocks",
-      "message": "Schedule for pearl-2 not refreshed (defillama-datasets.llama.fi answered HTTP 404 for /emissions/undefined); previous copy kept if any. Retried in a week."
-    }
-  ],
+  "problems": [],
   "retries": [
+    {
+      "source": "coingecko",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "coingecko",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
     {
       "source": "coingecko",
       "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
