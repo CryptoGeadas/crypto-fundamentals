@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30T19:54:41.177Z",
-  "startedAt": "2026-11-30T19:20:38.717Z",
+  "generated": "2026-12-01T05:12:37.500Z",
+  "startedAt": "2026-12-01T04:41:32.231Z",
   "healthy": true,
   "sources": {
     "defillama": "ok",
@@ -12,43 +12,43 @@
   "datasets": {
     "idmap": {
       "status": "updated",
-      "count": 3066,
-      "lastSuccess": "2026-11-30T19:21:27.486Z"
+      "count": 3067,
+      "lastSuccess": "2026-12-01T04:42:21.124Z"
     },
     "universe": {
       "status": "updated",
-      "count": 659,
-      "lastSuccess": "2026-11-30T19:21:27.486Z"
+      "count": 657,
+      "lastSuccess": "2026-12-01T04:42:21.124Z"
     },
     "unlocks": {
       "status": "updated",
       "count": 221,
-      "lastSuccess": "2026-11-30T19:21:36.050Z"
+      "lastSuccess": "2026-12-01T04:42:25.040Z"
     },
     "defi": {
       "status": "updated",
-      "count": 421,
-      "lastSuccess": "2026-11-30T19:22:36.189Z"
+      "count": 422,
+      "lastSuccess": "2026-12-01T04:42:53.755Z"
     },
     "peers": {
       "status": "updated",
       "count": 293,
-      "lastSuccess": "2026-11-30T19:22:36.701Z"
+      "lastSuccess": "2026-12-01T04:42:54.299Z"
     },
     "meta": {
       "status": "updated",
-      "count": 560,
-      "lastSuccess": "2026-11-30T19:25:56.037Z"
+      "count": 559,
+      "lastSuccess": "2026-12-01T04:44:45.486Z"
     },
     "attention": {
       "status": "updated",
       "count": 766,
-      "lastSuccess": "2026-11-30T19:50:57.122Z"
+      "lastSuccess": "2026-12-01T05:09:46.510Z"
     },
     "supply": {
       "status": "updated",
       "count": 715,
-      "lastSuccess": "2026-11-30T19:21:27.486Z"
+      "lastSuccess": "2026-12-01T04:42:21.124Z"
     }
   },
   "problems": [],
@@ -103,10 +103,6 @@
     },
     {
       "source": "coingecko",
-      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
-    },
-    {
-      "source": "audit",
       "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
     },
     {
