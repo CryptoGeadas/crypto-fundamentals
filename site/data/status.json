@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T07:40:46.598Z",
-  "startedAt": "2026-12-11T07:07:34.219Z",
+  "generated": "2026-12-12T07:37:32.966Z",
+  "startedAt": "2026-12-12T07:04:12.176Z",
   "healthy": false,
   "sources": {
     "defillama": "ok",
@@ -13,59 +13,49 @@
     "idmap": {
       "status": "updated",
       "count": 3074,
-      "lastSuccess": "2026-12-11T07:08:23.324Z"
+      "lastSuccess": "2026-12-12T07:06:01.471Z"
     },
     "universe": {
       "status": "updated",
-      "count": 658,
-      "lastSuccess": "2026-12-11T07:08:23.324Z"
+      "count": 655,
+      "lastSuccess": "2026-12-12T07:06:01.471Z"
     },
     "unlocks": {
       "status": "updated",
-      "count": 218,
-      "lastSuccess": "2026-12-11T07:08:47.951Z"
+      "count": 219,
+      "lastSuccess": "2026-12-12T07:06:24.983Z"
     },
     "defi": {
       "status": "updated",
-      "count": 414,
-      "lastSuccess": "2026-12-11T07:09:35.580Z"
+      "count": 412,
+      "lastSuccess": "2026-12-12T07:07:03.830Z"
     },
     "peers": {
       "status": "updated",
-      "count": 285,
-      "lastSuccess": "2026-12-11T07:09:35.986Z"
+      "count": 282,
+      "lastSuccess": "2026-12-12T07:07:04.401Z"
     },
     "meta": {
       "status": "updated",
-      "count": 556,
-      "lastSuccess": "2026-12-11T07:12:34.637Z"
+      "count": 555,
+      "lastSuccess": "2026-12-12T07:09:40.998Z"
     },
     "attention": {
       "status": "updated",
-      "count": 791,
-      "lastSuccess": "2026-12-11T07:38:35.875Z"
+      "count": 792,
+      "lastSuccess": "2026-12-12T07:34:41.966Z"
     },
     "supply": {
       "status": "updated",
-      "count": 743,
-      "lastSuccess": "2026-12-11T07:08:23.324Z"
+      "count": 744,
+      "lastSuccess": "2026-12-12T07:06:01.471Z"
     }
   },
   "problems": [
     {
       "level": "warning",
       "source": "defillama-unlocks",
-      "message": "Schedule for movement not refreshed (defillama-datasets.llama.fi answered HTTP 404 for /emissions/ooia); previous copy kept if any. Retried in a week."
-    },
-    {
-      "level": "warning",
-      "source": "defillama-unlocks",
-      "message": "Schedule for bsquared-network not refreshed (defillama-datasets.llama.fi answered HTTP 404 for /emissions/buzz-farming); previous copy kept if any. Retried in a week."
-    },
-    {
-      "level": "warning",
-      "source": "defillama-unlocks",
-      "message": "Schedule for katana-network-token not refreshed (defillama-datasets.llama.fi answered HTTP 404 for /emissions/undefined); previous copy kept if any. Retried in a week."
+      "message": "Schedule for pharos-network not refreshed (defillama-datasets.llama.fi answered HTTP 404 for /emissions/undefined); previous copy kept if any. Retried in a week."
     }
   ],
   "retries": [
@@ -123,6 +113,10 @@
     },
     {
       "source": "coingecko",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "audit",
       "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
     }
   ]
