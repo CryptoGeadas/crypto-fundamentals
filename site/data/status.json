@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T07:37:32.966Z",
-  "startedAt": "2026-12-12T07:04:12.176Z",
+  "generated": "2026-12-13T06:08:42.349Z",
+  "startedAt": "2026-12-13T05:37:15.207Z",
   "healthy": false,
   "sources": {
     "defillama": "ok",
@@ -13,56 +13,52 @@
     "idmap": {
       "status": "updated",
       "count": 3074,
-      "lastSuccess": "2026-12-12T07:06:01.471Z"
+      "lastSuccess": "2026-12-13T05:39:04.303Z"
     },
     "universe": {
       "status": "updated",
-      "count": 655,
-      "lastSuccess": "2026-12-12T07:06:01.471Z"
+      "count": 656,
+      "lastSuccess": "2026-12-13T05:39:04.303Z"
     },
     "unlocks": {
       "status": "updated",
       "count": 219,
-      "lastSuccess": "2026-12-12T07:06:24.983Z"
+      "lastSuccess": "2026-12-13T05:39:27.261Z"
     },
     "defi": {
       "status": "updated",
       "count": 412,
-      "lastSuccess": "2026-12-12T07:07:03.830Z"
+      "lastSuccess": "2026-12-13T05:39:52.656Z"
     },
     "peers": {
       "status": "updated",
       "count": 282,
-      "lastSuccess": "2026-12-12T07:07:04.401Z"
+      "lastSuccess": "2026-12-13T05:39:53.126Z"
     },
     "meta": {
       "status": "updated",
-      "count": 555,
-      "lastSuccess": "2026-12-12T07:09:40.998Z"
+      "count": 554,
+      "lastSuccess": "2026-12-13T05:42:11.085Z"
     },
     "attention": {
       "status": "updated",
-      "count": 792,
-      "lastSuccess": "2026-12-12T07:34:41.966Z"
+      "count": 793,
+      "lastSuccess": "2026-12-13T06:06:12.010Z"
     },
     "supply": {
       "status": "updated",
-      "count": 744,
-      "lastSuccess": "2026-12-12T07:06:01.471Z"
+      "count": 745,
+      "lastSuccess": "2026-12-13T05:39:04.303Z"
     }
   },
   "problems": [
     {
       "level": "warning",
       "source": "defillama-unlocks",
-      "message": "Schedule for pharos-network not refreshed (defillama-datasets.llama.fi answered HTTP 404 for /emissions/undefined); previous copy kept if any. Retried in a week."
+      "message": "Schedule for pearl-2 not refreshed (defillama-datasets.llama.fi answered HTTP 404 for /emissions/undefined); previous copy kept if any. Retried in a week."
     }
   ],
   "retries": [
-    {
-      "source": "coingecko",
-      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
-    },
     {
       "source": "coingecko",
       "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
