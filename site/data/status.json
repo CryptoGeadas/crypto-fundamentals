@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-13T06:08:42.349Z",
-  "startedAt": "2026-12-13T05:37:15.207Z",
+  "generated": "2026-12-14T06:00:59.601Z",
+  "startedAt": "2026-12-14T05:04:24.206Z",
   "healthy": false,
   "sources": {
     "defillama": "ok",
-    "coingecko": "ok",
-    "defillama-unlocks": "degraded",
+    "coingecko": "degraded",
+    "defillama-unlocks": "ok",
     "github": "ok",
     "audit": "ok"
   },
@@ -13,49 +13,49 @@
     "idmap": {
       "status": "updated",
       "count": 3074,
-      "lastSuccess": "2026-12-13T05:39:04.303Z"
+      "lastSuccess": "2026-12-14T05:06:13.005Z"
     },
     "universe": {
       "status": "updated",
       "count": 656,
-      "lastSuccess": "2026-12-13T05:39:04.303Z"
+      "lastSuccess": "2026-12-14T05:06:13.005Z"
     },
     "unlocks": {
       "status": "updated",
       "count": 219,
-      "lastSuccess": "2026-12-13T05:39:27.261Z"
+      "lastSuccess": "2026-12-14T05:06:39.840Z"
     },
     "defi": {
       "status": "updated",
-      "count": 412,
-      "lastSuccess": "2026-12-13T05:39:52.656Z"
+      "count": 414,
+      "lastSuccess": "2026-12-14T05:07:07.122Z"
     },
     "peers": {
       "status": "updated",
-      "count": 282,
-      "lastSuccess": "2026-12-13T05:39:53.126Z"
+      "count": 281,
+      "lastSuccess": "2026-12-14T05:07:09.081Z"
     },
     "meta": {
       "status": "updated",
-      "count": 554,
-      "lastSuccess": "2026-12-13T05:42:11.085Z"
+      "count": 557,
+      "lastSuccess": "2026-12-14T05:09:17.089Z"
     },
     "attention": {
       "status": "updated",
       "count": 793,
-      "lastSuccess": "2026-12-13T06:06:12.010Z"
+      "lastSuccess": "2026-12-14T05:37:44.148Z"
     },
     "supply": {
       "status": "updated",
       "count": 745,
-      "lastSuccess": "2026-12-13T05:39:04.303Z"
+      "lastSuccess": "2026-12-14T05:06:13.005Z"
     }
   },
   "problems": [
     {
       "level": "warning",
-      "source": "defillama-unlocks",
-      "message": "Schedule for pearl-2 not refreshed (defillama-datasets.llama.fi answered HTTP 404 for /emissions/undefined); previous copy kept if any. Retried in a week."
+      "source": "coingecko",
+      "message": "Watchlist snapshots paused after 47 of 90 (api.coingecko.com answered HTTP 429 for /api/v3/coins/securitize-corp); the rest are retried tomorrow."
     }
   ],
   "retries": [
@@ -109,6 +109,126 @@
     },
     {
       "source": "coingecko",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "coingecko",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "coingecko",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "coingecko",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "coingecko",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "coingecko",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "coingecko",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "coingecko",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "coingecko",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "coingecko",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "coingecko",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "audit",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "audit",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "audit",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "audit",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "audit",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "audit",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "audit",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "audit",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "audit",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "audit",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "audit",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "audit",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "audit",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "audit",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "audit",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "audit",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "audit",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "audit",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "audit",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
+    {
+      "source": "audit",
       "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
     },
     {
