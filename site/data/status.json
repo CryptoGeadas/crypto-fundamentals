@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T12:50:57.329Z",
-  "startedAt": "2026-12-19T12:18:13.399Z",
+  "generated": "2026-12-20T12:59:47.194Z",
+  "startedAt": "2026-12-20T12:26:00.027Z",
   "healthy": false,
   "sources": {
     "defillama": "ok",
@@ -13,49 +13,49 @@
     "idmap": {
       "status": "updated",
       "count": 3073,
-      "lastSuccess": "2026-12-19T12:20:02.286Z"
+      "lastSuccess": "2026-12-20T12:27:48.877Z"
     },
     "universe": {
       "status": "updated",
-      "count": 654,
-      "lastSuccess": "2026-12-19T12:20:02.286Z"
+      "count": 656,
+      "lastSuccess": "2026-12-20T12:27:48.877Z"
     },
     "unlocks": {
       "status": "updated",
-      "count": 216,
-      "lastSuccess": "2026-12-19T12:20:25.503Z"
+      "count": 215,
+      "lastSuccess": "2026-12-20T12:28:17.624Z"
     },
     "defi": {
       "status": "updated",
-      "count": 415,
-      "lastSuccess": "2026-12-19T12:20:59.223Z"
+      "count": 416,
+      "lastSuccess": "2026-12-20T12:29:14.131Z"
     },
     "peers": {
       "status": "updated",
-      "count": 279,
-      "lastSuccess": "2026-12-19T12:20:59.843Z"
+      "count": 278,
+      "lastSuccess": "2026-12-20T12:29:16.087Z"
     },
     "meta": {
       "status": "updated",
-      "count": 555,
-      "lastSuccess": "2026-12-19T12:23:04.875Z"
+      "count": 556,
+      "lastSuccess": "2026-12-20T12:31:36.753Z"
     },
     "attention": {
       "status": "updated",
-      "count": 800,
-      "lastSuccess": "2026-12-19T12:48:05.824Z"
+      "count": 803,
+      "lastSuccess": "2026-12-20T12:56:37.945Z"
     },
     "supply": {
       "status": "updated",
-      "count": 752,
-      "lastSuccess": "2026-12-19T12:20:02.286Z"
+      "count": 755,
+      "lastSuccess": "2026-12-20T12:27:48.877Z"
     }
   },
   "problems": [
     {
       "level": "warning",
       "source": "defillama-unlocks",
-      "message": "Schedule for pharos-network not refreshed (defillama-datasets.llama.fi answered HTTP 404 for /emissions/undefined); previous copy kept if any. Retried in a week."
+      "message": "Schedule for pearl-2 not refreshed (defillama-datasets.llama.fi answered HTTP 404 for /emissions/undefined); previous copy kept if any. Retried in a week."
     }
   ],
   "retries": [
