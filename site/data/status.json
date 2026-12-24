@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T14:27:53.962Z",
-  "startedAt": "2026-12-23T13:54:46.711Z",
+  "generated": "2026-12-24T14:31:03.230Z",
+  "startedAt": "2026-12-24T13:58:30.564Z",
   "healthy": true,
   "sources": {
     "defillama": "ok",
@@ -12,47 +12,51 @@
   "datasets": {
     "idmap": {
       "status": "updated",
-      "count": 3073,
-      "lastSuccess": "2026-12-23T13:55:35.710Z"
+      "count": 3074,
+      "lastSuccess": "2026-12-24T13:59:19.448Z"
     },
     "universe": {
       "status": "updated",
-      "count": 650,
-      "lastSuccess": "2026-12-23T13:55:35.710Z"
+      "count": 648,
+      "lastSuccess": "2026-12-24T13:59:19.448Z"
     },
     "unlocks": {
       "status": "updated",
-      "count": 216,
-      "lastSuccess": "2026-12-23T13:55:44.249Z"
+      "count": 214,
+      "lastSuccess": "2026-12-24T13:59:26.088Z"
     },
     "defi": {
       "status": "updated",
-      "count": 415,
-      "lastSuccess": "2026-12-23T13:57:34.200Z"
+      "count": 413,
+      "lastSuccess": "2026-12-24T13:59:46.204Z"
     },
     "peers": {
       "status": "updated",
-      "count": 275,
-      "lastSuccess": "2026-12-23T13:57:34.714Z"
+      "count": 274,
+      "lastSuccess": "2026-12-24T13:59:46.677Z"
     },
     "meta": {
       "status": "updated",
-      "count": 553,
-      "lastSuccess": "2026-12-23T13:59:47.569Z"
+      "count": 552,
+      "lastSuccess": "2026-12-24T14:01:57.878Z"
     },
     "attention": {
       "status": "updated",
       "count": 803,
-      "lastSuccess": "2026-12-23T14:24:48.619Z"
+      "lastSuccess": "2026-12-24T14:27:59.129Z"
     },
     "supply": {
       "status": "updated",
       "count": 755,
-      "lastSuccess": "2026-12-23T13:55:35.710Z"
+      "lastSuccess": "2026-12-24T13:59:19.448Z"
     }
   },
   "problems": [],
   "retries": [
+    {
+      "source": "coingecko",
+      "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
+    },
     {
       "source": "coingecko",
       "message": "HTTP 429 from api.coingecko.com (rate limited), retried after 60s"
